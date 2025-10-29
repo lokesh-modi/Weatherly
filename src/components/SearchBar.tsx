@@ -8,7 +8,7 @@ interface SearchBarProps {
 
 const popularCities = [
   'London', 'New York', 'Tokyo', 'Paris', 'Sydney',
-  'Dubai', 'Singapore', 'Mumbai', 'Toronto', 'Berlin'
+  'Dubai', 'Singapore', 'Mumbai', 'Toronto', 'Berlin', 'Surat','Ahmedabad'
 ];
 
 export function SearchBar({ onSearch, recentSearches }: SearchBarProps) {
@@ -60,7 +60,7 @@ export function SearchBar({ onSearch, recentSearches }: SearchBarProps) {
           }}
           onFocus={() => setShowSuggestions(true)}
           placeholder="Search for a city..."
-          className="w-full px-6 py-4 pl-14 text-lg rounded-2xl bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm border border-gray-200 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-400 shadow-lg transition-all"
+          className="w-full px-6 py-4 pl-14 text-lg rounded-2xl bg-white/90 dark:bg-gray-800/90 dark:text-gray-100 backdrop-blur-sm border border-gray-200 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-400 shadow-lg transition-all"
         />
         <button
           type="submit"
