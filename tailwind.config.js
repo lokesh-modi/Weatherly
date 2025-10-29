@@ -5,4 +5,15 @@ export default {
     extend: {},
   },
   plugins: [],
+
+  
+  darkMode: 'class',  // ✅ important
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+
+
 };
+
+
