@@ -7,9 +7,94 @@ interface SearchBarProps {
 }
 
 const popularCities = [
-  'London', 'New York', 'Tokyo', 'Paris', 'Sydney',
-  'Dubai', 'Singapore', 'Mumbai', 'Toronto', 'Berlin', 'Surat','Ahmedabad'
+  // Andaman and Nicobar Islands
+  'Port Blair', 'Garacharma', 'Bombooflat', 'Rangat',
+
+  // Andhra Pradesh
+  'Visakhapatnam', 'Vijayawada', 'Tirupati', 'Guntur', 'Delhi',
+
+  // Arunachal Pradesh
+  'Itanagar', 'Tawang', 'Ziro', 'Pasighat',
+
+  // Assam
+  'Guwahati', 'Silchar', 'Dibrugarh', 'Jorhat',
+
+  // Bihar
+  'Patna', 'Gaya', 'Bhagalpur', 'Muzaffarpur',
+
+  // Chhattisgarh
+  'Raipur', 'Bilaspur', 'Durg', 'Korba',
+
+  // Goa
+  'Panaji', 'Margao', 'Mapusa', 'Ponda',
+
+  // Gujarat
+  'Ahmedabad', 'Surat', 'Vadodara', 'Rajkot',
+
+  // Haryana
+  'Gurugram', 'Faridabad', 'Panipat', 'Hisar',
+
+  // Himachal Pradesh
+  'Shimla', 'Manali', 'Dharamshala', 'Solan',
+
+  // Jharkhand
+  'Ranchi', 'Jamshedpur', 'Dhanbad', 'Hazaribagh',
+
+  // Karnataka
+  'Bengaluru', 'Mysuru', 'Mangaluru', 'Hubballi',
+
+  // Kerala
+  'Thiruvananthapuram', 'Kochi', 'Kozhikode', 'Thrissur',
+
+  // Madhya Pradesh
+  'Bhopal', 'Indore', 'Gwalior', 'Jabalpur',
+
+  // Maharashtra
+  'Mumbai', 'Pune', 'Nagpur', 'Nashik',
+
+  // Manipur
+  'Imphal', 'Churachandpur', 'Thoubal', 'Kakching',
+
+  // Meghalaya
+  'Shillong', 'Tura', 'Jowai', 'Nongpoh',
+
+  // Mizoram
+  'Aizawl', 'Lunglei', 'Champhai', 'Serchhip',
+
+  // Nagaland
+  'Kohima', 'Dimapur', 'Mokokchung', 'Wokha',
+
+  // Odisha
+  'Bhubaneswar', 'Cuttack', 'Rourkela', 'Puri',
+
+  // Punjab
+  'Amritsar', 'Ludhiana', 'Jalandhar', 'Patiala',
+
+  // Rajasthan
+  'Jaipur', 'Udaipur', 'Jodhpur', 'Kota',
+
+  // Sikkim
+  'Gangtok', 'Namchi', 'Geyzing', 'Mangan',
+
+  // Tamil Nadu
+  'Chennai', 'Coimbatore', 'Madurai', 'Tiruchirappalli',
+
+  // Telangana
+  'Hyderabad', 'Warangal', 'Nizamabad', 'Karimnagar',
+
+  // Tripura
+  'Agartala', 'Udaipur', 'Kailashahar', 'Belonia',
+
+  // Uttar Pradesh
+  'Lucknow', 'Varanasi', 'Agra', 'Noida',
+
+  // Uttarakhand
+  'Dehradun', 'Haridwar', 'Rishikesh', 'Haldwani',
+
+  // West Bengal
+  'Kolkata', 'Siliguri', 'Durgapur', 'Asansol'
 ];
+
 
 export function SearchBar({ onSearch, recentSearches }: SearchBarProps) {
   const [query, setQuery] = useState('');
